@@ -125,38 +125,7 @@ Student-Management-Data-Cleaning/
 │
 ├── Student_Management_Data_Cleaning.ipynb
 ├── README.md
-└── requirements.txt
 ```
-
----
-
-## 🚀 How to Run
-
-1. Clone the repository.
-
-```bash
-git clone https://github.com/your-username/student-management-data-cleaning.git
-```
-
-2. Navigate to the project directory.
-
-```bash
-cd student-management-data-cleaning
-```
-
-3. Install the required libraries.
-
-```bash
-pip install pandas numpy
-```
-
-4. Open the Jupyter Notebook.
-
-```bash
-jupyter notebook
-```
-
-5. Run all notebook cells sequentially.
 
 ---
 
@@ -175,8 +144,6 @@ By completing this project, you will learn how to:
 
 **Kundavi S**
 
-Data Science Student | Python | SQL | Pandas | NumPy | Power BI | Data Analytics
+Data Science | Python | SQL | Pandas | NumPy | Power BI | Data Analytics
 
 ---
-
-## ⭐ If you found this project useful, consider giving it a star!
